@@ -1,0 +1,33 @@
+# PAY DAY / Collector 052
+
+A retro, mobile-first collection tracker for Norm's Meowth family and associated collectibles.
+No framework, build process, API key, or backend needed. Serve the folder as a static website.
+
+## Start
+Open index.html in a browser (or run python3 -m http.server 8000 in the directory and visit http://localhost:8000). For GitHub Pages, commit these files to the repository root, then enable Pages from main / (root) in Settings → Pages.
+
+## Collection rules
+- Target: each English release and distinct English printing/foil/stamp/edition, plus one preferred version of a genuinely foreign-exclusive release (Japanese, then Chinese, then other languages).
+- Optional: translations/reprints of an existing English target.
+- Review: ambiguous exclusivity or unidentified printing. Decide before including in progress.
+- Excluded: custom art and unrelated extras. They remain in the personal archive.
+- Owned quantity is physical copies; target progress uses unique catalog records, not quantity.
+- Seed: 72 physical items, 53 Meowth, 9 evolution cards, 10 related items (including 2 custom art cards and 3 unrelated Rattata/Raticate).
+- Catalog is a starter checklist, NOT an exhaustive worldwide list; some numbers, finish variants, international exclusivity, provenance and condition require verification.
+- 2010 Meowth and vintage movie card number need verification. 30th Celebration duplicate foil distinctions and older Jungle copyright differences should be checked against photos.
+- Card stickers are notes, NOT current values.
+
+## Pricing
+Open a record, click Find catalog matches, inspect a candidate, confirm exact edition/language/foil and choose the matching TCGplayer USD market variant (TCGdex API). For languages or prints without a reliable match, use sold-listing research and enter USD price, source and date manually. A refresh button updates only previously linked and confirmed market variants. Market prices are not an appraisal of damaged or graded copies. Unknown prices remain blank and totals are partial; custom art is not counted toward the priced TCG total. Imported data can include manual prices for art.
+
+## Data
+All changes are browser-local using localStorage. Export JSON before switching devices or clearing browser data. Import replaces current records after confirmation. The two supplied art photos are included; optionally attach other photos using the card editor. Personal photos, seed ownership and creator notes become public if included in a public GitHub Pages deployment; remove them or use a private arrangement if that's not wanted. Edits in the browser are not uploaded to the repository or shared between devices. 
+
+Sources for the initial checklist:
+- https://bulbapedia.bulbagarden.net/wiki/Meowth_(TCG)
+- https://bulbapedia.bulbagarden.net/wiki/Persian_(TCG)
+- https://bulbapedia.bulbagarden.net/wiki/Perrserker_(TCG)
+- https://tcgdex.dev/rest/filtering-sorting-pagination
+- https://tcgdex.dev/markets-prices
+
+Unofficial personal collector tool; not affiliated with Pokémon. Card artwork belongs to the respective creators/rights holders.
