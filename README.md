@@ -31,3 +31,11 @@ Sources for the initial checklist:
 - https://tcgdex.dev/markets-prices
 
 Unofficial personal collector tool; not affiliated with Pokémon. Card artwork belongs to the respective creators/rights holders.
+
+## v0.2.0 — Rocket Archives
+
+- Master set and worldwide views; separate English and foreign-exclusive progress, artwork coverage and partial market-price coverage.
+- Global TCGdex discovery by language and card name. Imported candidates are unowned and Review, not automatically part of the master set. Confirm edition, foil, stamps, cameos and English-equivalent rules manually.
+- English scanner links catalog artwork only after one exact name, number and set match. Artwork is a representative catalog image, not proof of a particular foil. Basic market variants can receive USD prices only if explicitly supported by the catalog and dated; manual prices and damaged/graded copies are not overwritten. Special promos, stamps and other unresolved finishes require manual verification.
+- Catalog availability varies by language; not a comprehensive master checklist, and non-TCG items are manually curated. No live update happens until you select a lookup action. Reference: https://tcgdex.dev/reference/card and https://tcgdex.dev/status.
+- The existing browser storage key and initial collection are unchanged. Export JSON before major updates or switching devices; GitHub does not synchronize your personal browser data.
