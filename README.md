@@ -39,3 +39,12 @@ Unofficial personal collector tool; not affiliated with Pokémon. Card artwork b
 - English scanner links catalog artwork only after one exact name, number and set match. Artwork is a representative catalog image, not proof of a particular foil. Basic market variants can receive USD prices only if explicitly supported by the catalog and dated; manual prices and damaged/graded copies are not overwritten. Special promos, stamps and other unresolved finishes require manual verification.
 - Catalog availability varies by language; not a comprehensive master checklist, and non-TCG items are manually curated. No live update happens until you select a lookup action. Reference: https://tcgdex.dev/reference/card and https://tcgdex.dev/status.
 - The existing browser storage key and initial collection are unchanged. Export JSON before major updates or switching devices; GitHub does not synchronize your personal browser data.
+
+## v0.3.0 — Lucky Cat Vault
+
+- Nine records per virtual binder page, family shelves, separate owned/all/missing views and quick hunting priority controls. On narrow screens pockets use two columns rather than three.
+- Species classification is inferred from name/category; manually override unknown or incorrectly inferred family in the record editor. Cameo, vintage, custom art and unrelated items use their category shelf. Artist and optional creator/reference URL can be added without altering source price metadata.
+- Compare up to four tracked records, including different languages and variants. Comparison is manual, not an automatic claim of equivalence. Catalog images remain representative, and missing images use placeholders.
+- Show mode: star priorities, search, quick-add ownership, set an optional USD spending budget, log purchases by total paid and quantity, and undo logged buys. Paid prices are not market estimates. Purchases are stored on each associated card; deleting that card also deletes its receipts. Starting a new session preserves ownership and historical purchase entries, but only the active session is displayed.
+- Known checklist milestones are not a worldwide completion percentage. No verified new catalog records are added by this UI upgrade; manual discovery and verification remain available.
+- Collection backup now includes active show-session settings and purchase history. Older backups remain importable. Data is browser-local; no account or automatic multi-device synchronization.
