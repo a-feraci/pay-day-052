@@ -48,3 +48,10 @@ Unofficial personal collector tool; not affiliated with Pokémon. Card artwork b
 - Show mode: star priorities, search, quick-add ownership, set an optional USD spending budget, log purchases by total paid and quantity, and undo logged buys. Paid prices are not market estimates. Purchases are stored on each associated card; deleting that card also deletes its receipts. Starting a new session preserves ownership and historical purchase entries, but only the active session is displayed.
 - Known checklist milestones are not a worldwide completion percentage. No verified new catalog records are added by this UI upgrade; manual discovery and verification remain available.
 - Collection backup now includes active show-session settings and purchase history. Older backups remain importable. Data is browser-local; no account or automatic multi-device synchronization.
+
+## v0.3.1 — Lucky Cat visual edition
+
+- Original generated maneki-neko hero illustration, embedded as a locally served optimized WebP in `artwork.css` (no external image request). Decorative illustration is not a Pokémon card or a depiction of a catalog print.
+- Red-and-brass hardware-inspired header, LCD-style progress bar, sticky navigation, full-card artwork frames, differentiated missing/unlinked prints, and refreshed binder, comparison and card-show surfaces.
+- Hero shortcuts open the existing vault and target hunt list; all original collection and market controls remain in place.
+- Real card photographs and linked catalog artwork are still displayed unaltered. Missing art is explicitly labeled; use Rocket Archives to link the actual catalog artwork. No new inventory records or assumed artwork matches are introduced.
