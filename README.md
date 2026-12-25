@@ -55,3 +55,6 @@ Unofficial personal collector tool; not affiliated with Pokémon. Card artwork b
 - Red-and-brass hardware-inspired header, LCD-style progress bar, sticky navigation, full-card artwork frames, differentiated missing/unlinked prints, and refreshed binder, comparison and card-show surfaces.
 - Hero shortcuts open the existing vault and target hunt list; all original collection and market controls remain in place.
 - Real card photographs and linked catalog artwork are still displayed unaltered. Missing art is explicitly labeled; use Rocket Archives to link the actual catalog artwork. No new inventory records or assumed artwork matches are introduced.
+
+### v0.3.2 — Rocket Night Edition
+A pixel-style collector terminal with original procedural lucky-cat artwork, a persistent Rocket Night theme, and optional original generated sound cues. Sound effects are off initially; enable them with the header switch. Acquisition cues play on successful saved increases in owned quantity; known checklist, category, and set milestones celebrate only when the existing target membership remains unchanged and becomes fully owned. Imports do not play acquisition or completion sounds. The inventory storage key and catalog remain unchanged.
